@@ -1,0 +1,199 @@
+/* App.css */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#0b6d73;
+}
+
+/* MAIN */
+
+.main{
+  min-height:100vh;
+  width:100%;
+}
+
+/* NAVBAR */
+
+.navbar{
+  width:100%;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:18px 7%;
+
+  background:white;
+}
+
+/* LOGO */
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.circle{
+  width:18px;
+  height:18px;
+
+  border-radius:50%;
+
+  background:linear-gradient(
+    to bottom,
+    #55d66b,
+    #178a44
+  );
+}
+
+.logo h2{
+  color:#2d5d47;
+  font-size:22px;
+}
+
+/* LINKS */
+
+.links{
+  display:flex;
+  gap:35px;
+}
+
+.links a{
+  text-decoration:none;
+  color:#444;
+  font-size:15px;
+}
+
+.links a:hover{
+  color:#0b6d73;
+}
+
+/* CONTENT */
+
+.content{
+  width:100%;
+  max-width:950px;
+
+  margin:auto;
+
+  text-align:center;
+
+  color:white;
+
+  padding:70px 20px;
+}
+
+.top-text{
+  font-size:11px;
+  letter-spacing:4px;
+  margin-bottom:15px;
+}
+
+h1{
+  font-size:56px;
+  margin-bottom:18px;
+}
+
+.sub-text{
+  margin-bottom:30px;
+  font-size:14px;
+}
+
+/* TABLE */
+
+.table-container{
+  background:white;
+
+  border-radius:12px;
+
+  overflow:hidden;
+
+  box-shadow:
+  0 18px 40px rgba(0,0,0,0.25);
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+/* TABLE HEAD */
+
+thead{
+  background:linear-gradient(
+    to right,
+    #37d0c3,
+    #55d66b
+  );
+}
+
+th{
+  color:white;
+
+  text-align:left;
+
+  padding:18px 24px;
+
+  font-size:15px;
+}
+
+/* TABLE BODY */
+
+td{
+  padding:18px 24px;
+
+  text-align:left;
+
+  color:#444;
+
+  border-bottom:1px solid #ececec;
+}
+
+tbody tr:last-child td{
+  border-bottom:none;
+}
+
+tbody tr:hover{
+  background:#f5fffd;
+}
+
+/* BOTTOM TEXT */
+
+.bottom-text{
+  margin-top:18px;
+  font-size:14px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .navbar{
+    flex-direction:column;
+    gap:15px;
+  }
+
+  .links{
+    gap:18px;
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  h1{
+    font-size:34px;
+  }
+
+  th,
+  td{
+    padding:12px;
+    font-size:13px;
+  }
+
+}
